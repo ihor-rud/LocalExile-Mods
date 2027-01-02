@@ -99,7 +99,6 @@ versions it works with. The maintainers publish the releases of the mods in this
 | [itemrarity](mods/itemrarity/) | 10 times the chance of magic, rare and unique equipment. |
 | [legacydrops](mods/legacydrops/) | Opt-in legacy and owner-directed drop policies: retired/legacy uniques on bosses, Delve/Mirage substitutes, shipping specials, Rotting Legion on Blighted maps, and half-weight quality currency. |
 | [liveeconomy](mods/liveeconomy/) | Faustus's Currency Exchange as a live market: the official Path of Exile leagues' prices, a spread, depth, and orders that fill with time. |
-| [lootweights](mods/lootweights/) | Tune drop quantity, rarity, gold, maps, item kinds, map cards and scarabs, and single currencies, cards and scarabs. |
 | [mercenaries326](mods/mercenaries326/) | Hire permanent mercenaries on any class, duel to exile attribute types for ten encounters, and customize unique armour, encounter levels and Luminary bonuses. |
 | [mirage](mods/mirage/) | The Mirage league (3.28): Faridun's captive djinn, Wishes and mirage areas in maps, in every league and Standard. |
 | [necropolis](mods/necropolis/) | Core Necropolis corpse-crafting in a 2D 64-plot Morgue & Coffin Locker UI with magnetic auto-collect and Undertaker Arimor. |
